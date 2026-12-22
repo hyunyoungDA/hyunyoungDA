@@ -1,6 +1,6 @@
 # Hi, I'm Hyunyoung Oh 👋
 
-### AI Systems | Agentic AI | LLM Infrastructure
+### Agentic AI | AI Systems | LLM Infrastructure
 
 Computer Engineering undergraduate at **Sungkyul University**, currently conducting research at **KAIST Kim Jaechul Graduate School of AI** and dispatched to **AITRICS** as an AI Researcher.
 
