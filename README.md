@@ -78,19 +78,21 @@ B.S. in Computer Engineering | Expected February 2027
 
 - 오현영, 안재훈*, 김영환*, "Study on Operational Cost Optimization Orchestration System via Kubernetes Native Scheduler and JIT Infrastructure Reconfiguration," The Institute of Electronics and Information Engineers (IEIE) Conference, Korea (Jun. 2026).
 
+- **Hyunyoung Oh**, Junhaeng Lee, Young Myoung Kang*, "Self-Reflection Structured Experience 프레임워크를 이용한 거대언어모델(LLM) 학습 최적화 연구," 한국통신학회 추계학술대회, Gyeongju, Korea (Nov. 2025) — Poster.
+
 - Junhaeng Lee, **Hyunyoung Oh**, Sangwoo Park, Young Myoung Kang*, "KcELECTRA 모델을 활용한 악성 댓글 탐지 및 선한 댓글 우선 정렬," 한국멀티미디어학회 춘계학술대회, Seoul, Korea (May 2025) — Poster.
 
 - Junhaeng Lee, **Hyunyoung Oh**, Sangwoo Park, Young Myoung Kang*, "Context-Award Named Entity Recognition for Neologism Detection: A Deep Learning Approach to Bridging Generational Language Gaps," PlatCon-25 CIA 2025, Jeju, Korea (Aug. 2025) — Oral.
-
-- **Hyunyoung Oh**, Junhaeng Lee, Young Myoung Kang*, "Self-Reflection Structured Experience 프레임워크를 이용한 거대언어모델(LLM) 학습 최적화 연구," 한국통신학회 추계학술대회, Gyeongju, Korea (Nov. 2025) — Poster.
 
 ---
 
 ## 🏆 Awards & Honors
 
 - **Best Paper Award** — PlatCon-25 CIA 2025 (Aug. 2025)
+  
 - **1st Place Award** — NVIDIA AI Talent Development Program (Aug. 2025)
   - Senior-Friendly LLM-Based Voice Chatbot Service
+    
 - **Best Award** — AI CONNECT Youth Tech Day (Oct. 2025)
   - Friendly LLM-Based End-to-End Voice Service
 
